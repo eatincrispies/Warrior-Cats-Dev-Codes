@@ -19,8 +19,8 @@ Enter a code on the controller with less than half a second between presses:
 | Y, Y, RB, RB, Y, Y, RB, RB | Hide or show the HUD |
 | Up, Down, Up, Down, Up, Down, Up, Down | Performance stats |
 | Left, Down, Right, Left, Down, Right | Developer console and quest log |
-| Up, Down, Left, Right, X, B | Win the current fight (untested) |
-| B, X, Right, Left, Down, Up | Lose the current fight (untested) |
+| Up, Down, Left, Right, X, B | Win the current fight |
+| B, X, Right, Left, Down, Up | Lose the current fight |
 
 The cheats menu code is new. The game has the menu but never had a code for it. The two DLC entries in the menu are blocked.
 
