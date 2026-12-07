@@ -1,6 +1,6 @@
 # Warrior Cat Developer Codes
 
-Brings back the developer button codes in Warrior Cats: Clans of the Forest. The game still contains the codes and the cheats they run, but the part that listened for the buttons was cut from the release build. This ASI listens again.
+Brings back the developer button codes in Warrior Cats: Clans of the Forest. The game still contains the codes and the cheats they run, but the part that listened for the buttons was cut from the release build.
 
 ## Install
 
@@ -11,7 +11,7 @@ The loader loads every `.asi` in `Win64`, `Win64\scripts` and `Win64\plugins`. T
 
 ## Codes
 
-Enter a code on the controller with less than half a second between presses. A beep confirms it.
+Enter a code on the controller with less than half a second between presses:
 
 | Code | Effect |
 | --- | --- |
