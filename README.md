@@ -1,4 +1,4 @@
-# WarriorCatsDevCodes
+# Warrior Cat Developer Codes
 
 Brings back the developer button codes in Warrior Cats: Clans of the Forest. The game still contains the codes and the cheats they run, but the part that listened for the buttons was cut from the release build. This ASI listens again.
 
