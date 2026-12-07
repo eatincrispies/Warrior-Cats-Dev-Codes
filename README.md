@@ -52,6 +52,6 @@ The cheats menu code is new. The game has the menu but never had a code for it. 
 - `PressWindow`: seconds allowed between presses.
 - `[ExtraCodes]`: add your own codes as `cheat tag = buttons`. Buttons: Up, Down, Left, Right, A, B, X, Y, LB, RB, LT, RT, LS, RS, Back, Start (PlayStation names work too).
 
-## Build
+## Credits
 
-`build_WarriorCatsDevCodes_x64_vs.bat` builds the x64 ASI and the `version.dll` loader (`Loader\WrcAsiLoader.vcxproj`) into `Build`.
+- eatincrispies (me :3)
