@@ -2,6 +2,8 @@
 
 Brings back the developer button codes in Warrior Cats: Clans of the Forest. The game still contains the codes and the cheats they run, but the part that listened for the buttons was cut from the release build.
 
+Note: The cheats menu code is new. The game has the menu but never had a code for it. The two DLC entries in the menu are blocked.
+
 ## Install
 
 1. Copy `version.dll` (the included ASI loader) to `Wrc\Binaries\Win64`, next to `Wrc-Win64-ShippingDRM.exe`.
@@ -21,8 +23,6 @@ Enter a code on the controller with less than half a second between presses:
 | Left, Down, Right, Left, Down, Right | Developer console and quest log |
 | Up, Down, Left, Right, X, B | Win the current fight |
 | B, X, Right, Left, Down, Up | Lose the current fight |
-
-The cheats menu code is new. The game has the menu but never had a code for it. The two DLC entries in the menu are blocked.
 
 ## Screenshots
 
@@ -47,10 +47,15 @@ The cheats menu code is new. The game has the menu but never had a code for it. 
 
 `KeyCheats = True` turns on the developer number keys: 3 and 4 jump between developer points, 5 uses an item, 7 starts a bonding dialogue, 9 changes the language and 0 changes the button icons.
 
-## INI
+## Configuration
 
 - `PressWindow`: seconds allowed between presses.
 - `[ExtraCodes]`: add your own codes as `cheat tag = buttons`. Buttons: Up, Down, Left, Right, A, B, X, Y, LB, RB, LT, RT, LS, RS, Back, Start (PlayStation names work too).
+
+# Still need things done
+
+- Free Camera
+- Debug Render
 
 ## Credits
 
